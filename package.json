@@ -1,0 +1,11 @@
+{
+  "name": "jobsvai-portal",
+  "private": true,
+  "scripts": {
+    "build:css": "tailwindcss -i ./web/shared-ui/src/input.css -o ./web/shared-ui/static/css/app.css --minify",
+    "watch:css": "tailwindcss -i ./web/shared-ui/src/input.css -o ./web/shared-ui/static/css/app.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
